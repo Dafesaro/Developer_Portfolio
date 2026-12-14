@@ -5,21 +5,21 @@ Here you’ll find the projects I’ve built during my journey as a software dev
 
 ---
 
-## 🚀 Projects
+##  Projects
 
-### 🌿 [WEEDGITAL](https://github.com/Dafesaro/WEEDGITAL)
-> 🧪 **First academic project** during my technological studies (theory-only semester).  
+###  [WEEDGITAL](https://github.com/Dafesaro/WEEDGITAL)
+>  **First academic project** during my technological studies (theory-only semester).  
 > Developed as a standalone Java Maven project using **NetBeans**, without any frameworks.  
 > This project helped me strengthen my Java fundamentals and object-oriented thinking.
 
-### 🥖 [La Panacha – Recipe Manager](https://github.com/Dafesaro/La-Panacha)
-> 📚 **Developed during my professional internship** at *Indra Company* as part of my academic training.  
+###  [La Panacha – Recipe Manager](https://github.com/Dafesaro/La-Panacha)
+>  **Developed during my professional internship** at *Indra Company* as part of my academic training.  
 > This project manages recipes for a bakery system, including ingredients, instructions, and category handling.  
 > Built with a layered architecture and relational database integration (MySQL).
 
 ---
 
-## 🛠️ Technologies
+##  Technologies
 
 - Java 14
 - MySQL
